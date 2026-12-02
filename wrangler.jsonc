@@ -25,7 +25,11 @@
     // O token vai como Secret META_CAPI_TOKEN no painel do Cloudflare, nunca aqui.
     "META_PIXEL_ID": "650460263189144",
     // domínio oficial: o endereço *.workers.dev redireciona para cá (CRM e API seguem nos dois)
-    "SITE_URL": "https://coupe.lancamentocyrela.com.br"
+    "SITE_URL": "https://coupe.lancamentocyrela.com.br",
+    // CRM unificado de todos os empreendimentos: os leads do site vão para lá
+    "CRM_URL": "https://crm.lancamentobarra.com.br",
+    "EMPREENDIMENTO": "coupe",
+    "EMPREENDIMENTO_NOME": "Coupé"
   },
   "keep_vars": true,
   "observability": { "enabled": true }
